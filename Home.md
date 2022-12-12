@@ -1,7 +1,5 @@
 <To-do-list>
-
 기획안 작성 (~12/16)
-
 양식: https://app.slack.com/client/T0455KD5WCS/C04BD7BTCJ0
 
 프로젝트 명세서: 
