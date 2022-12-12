@@ -6,5 +6,7 @@
   - 공모전 참고자료: https://thoughtful-arch-8c2.notion.site/NICE-DNB-TOP10-1c12bd71e2574918ae4ea2933a4d855f
   - https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1034839&parentSeq=1034839
 
+- 벤처기업 리스트: https://www.smes.go.kr/venturein/pbntc/searchVntrCmp
+
 
 
