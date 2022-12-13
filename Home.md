@@ -4,7 +4,7 @@
 - 참고사항:
   - 프로젝트 명세서: https://devsosin.notion.site/ESG-090107b234454c5faae081f4ebe3e01d
   - 공모전 참고자료: https://thoughtful-arch-8c2.notion.site/NICE-DNB-TOP10-1c12bd71e2574918ae4ea2933a4d855f
-  - https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1034839&parentSeq=1034839
+  - 중기부 ESG 가이드라인: https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1034839&parentSeq=1034839
 
 - 벤처기업 리스트: https://www.smes.go.kr/venturein/pbntc/searchVntrCmp
 
