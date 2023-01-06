@@ -7,6 +7,9 @@
   - 중기부 ESG 가이드라인: https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&bcIdx=1034839&parentSeq=1034839
 
 - 벤처기업 리스트: https://www.smes.go.kr/venturein/pbntc/searchVntrCmp
+- 학습데이터 : https://www.data.go.kr/data/15075840/fileData.do?recommendDataYn=Y
+
+
 
 
 
