@@ -2,7 +2,9 @@
 
 
 
-https://embed.notion-tools.com/block/html/index.html
+<iframe src="https://public.tableau.com/views/_esg/sheet0?:showVizHome=no&:embed=true
+" width="1024" height="700">
+</iframe>
 
 
 https://public.tableau.com/views/_esg/sheet0?:language=ko-KR&:display_count=n&:origin=viz_share_link                
